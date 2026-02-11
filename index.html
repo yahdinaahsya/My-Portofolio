@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yahdi | Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'bg-cream': '#FDFBF7',
+                        'accent-orange': '#FF8C32',
+                        'accent-orange-light': '#FFAD66',
+                        'accent-yellow': '#FFD56B',
+                        'soft-pink': '#FFEBEB',
+                        'soft-blue': '#E6F4F1',
+                        'text-dark': '#1F1F1F',
+                    },
+                    borderRadius: {
+                        '4xl': '2.5rem',
+                        '5xl': '3rem',
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0, 0, 0, 0.05)',
+                        'glow': '0 0 20px rgba(255, 140, 50, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FDFBF7;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.06);
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+
+<body class="text-text-dark font-sans selection:bg-accent-orange selection:text-white overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 flex justify-center py-6 px-4">
+        <div class="glass rounded-full px-6 py-3 flex items-center justify-between gap-8 md:gap-12 shadow-sm">
+            <div class="flex items-center gap-2 cursor-pointer">
+                <div
+                    class="w-8 h-8 bg-accent-orange rounded-full flex items-center justify-center text-white font-bold text-sm">
+                    Y</div>
+                <span class="font-bold text-lg tracking-tight">Yahdi.</span>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-1">
+                <a href="#home"
+                    class="px-5 py-2 rounded-full text-sm font-medium hover:text-accent-orange transition-colors">Home</a>
+                <a href="#skills"
+                    class="px-5 py-2 rounded-full text-sm font-medium hover:text-accent-orange transition-colors">Skills</a>
+                <a href="#work"
+                    class="px-5 py-2 rounded-full text-sm font-medium hover:text-accent-orange transition-colors">Projects</a>
+                <a href="#experience"
+                    class="px-5 py-2 rounded-full text-sm font-medium hover:text-accent-orange transition-colors">Experience</a>
+            </div>
+
+            <a href="#contact"
+                class="bg-text-dark text-white px-6 py-2.5 rounded-full text-sm font-medium hover:bg-accent-orange transition-colors shadow-lg">Let's
+                Talk</a>
+        </div>
+    </nav>
+
+    <!-- Main Wrapper -->
+    <main class="max-w-7xl mx-auto px-6 pt-32 pb-20 space-y-32">
+
+        <!-- HERO SECTION -->
+        <section id="home" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center min-h-[80vh]">
+            <!-- Text Content -->
+            <div class="order-2 lg:order-1 space-y-8 relative z-10">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-gray-100 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    <span class="text-xs font-semibold text-gray-500 uppercase tracking-wide">Software Engineer & Mobile
+                        Developer</span>
+                </div>
+
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-[1.1] tracking-tight text-text-dark">
+                    Build. <span class="text-accent-orange">Solve.</span><br>Scale.
+                </h1>
+
+                <p class="text-lg text-gray-600 max-w-lg font-body leading-relaxed">
+                    I craft high-performance software and intuitive digital experiences. Specializing in Flutter,
+                    Kotlin, and scalable backend systems with a strong commitment to SOLID principles.
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="#work"
+                        class="px-8 py-4 bg-accent-orange text-white rounded-full font-bold shadow-glow hover:bg-orange-600 transition-all hover:-translate-y-1">View
+                        My Work</a>
+                    <a href="#"
+                        class="px-8 py-4 border-2 border-gray-200 text-text-dark rounded-full font-bold hover:border-text-dark transition-colors">Download
+                        CV</a>
+                </div>
+            </div>
+
+            <!-- Image/Visual -->
+            <div class="order-1 lg:order-2 relative flex justify-center">
+                <!-- Background Blob -->
+                <div
+                    class="absolute inset-0 bg-gradient-to-tr from-accent-yellow/30 to-soft-pink rounded-full blur-3xl scale-90 animate-pulse">
+                </div>
+
+                <!-- Photo Container -->
+                <div
+                    class="relative w-80 h-80 md:w-[500px] md:h-[500px] glass-card rounded-[3rem] p-4 flex items-center justify-center rotate-3 hover:rotate-0 transition-transform duration-500">
+                    <div class="w-full h-full bg-gray-100 rounded-[2.5rem] overflow-hidden relative">
+                        <!-- USER PHOTO -->
+                        <img src="assets/profile.JPG" alt="Yahdina Profile" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -right-6 glass px-6 py-4 rounded-3xl shadow-lg animate-float"
+                        style="animation-delay: 1s;">
+                        <p class="text-xs font-bold text-gray-400 uppercase">Experience</p>
+                        <p class="text-xl font-bold text-text-dark">1+ Years</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNICAL SKILLS SECTION -->
+        <section id="skills">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Technical Expertise</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">A comprehensive toolset for building robust applications.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Backend Card -->
+                <div class="glass-card p-10 rounded-[3rem] bg-gradient-to-br from-white to-blue-50/50">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-3xl mb-8">💻
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Backend & Systems</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-blue-400"></span> PHP (Laravel/CI4)
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-blue-400"></span> PostgreSQL
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-blue-400"></span> System Architecture
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-blue-400"></span> RESTful APIs
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Frontend Card -->
+                <div class="glass-card p-10 rounded-[3rem] bg-gradient-to-br from-white to-orange-50/50">
+                    <div class="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center text-3xl mb-8">🎨
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Frontend & UI</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-accent-orange"></span> Flutter (Mobile)
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-accent-orange"></span> Kotlin
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-accent-orange"></span> HTML / CSS / Tailwind
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-accent-orange"></span> Figma (UI/UX)
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Tools Card -->
+                <div class="glass-card p-10 rounded-[3rem] bg-gradient-to-br from-white to-pink-50/50">
+                    <div class="w-16 h-16 bg-pink-100 rounded-2xl flex items-center justify-center text-3xl mb-8">⚡
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Tools & Others</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-pink-400"></span> Git / GitHub
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-pink-400"></span> Android Studio
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-pink-400"></span> Agile / Scrum
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-600">
+                            <span class="w-2 h-2 rounded-full bg-pink-400"></span> LaTeX / Notion
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="work">
+            <div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-4">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4">Selected Projects</h2>
+                    <p class="text-gray-500">Highlighting successful deployments and innovations.</p>
+                </div>
+                <a href="#" class="text-accent-orange font-bold hover:underline">View All GitHub -></a>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Project 1 -->
+                <div
+                    class="glass-card p-8 md:p-12 rounded-[3.5rem] bg-white group hover:shadow-2xl transition-all duration-500">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div class="space-y-6">
+                            <span
+                                class="px-4 py-2 bg-orange-100 text-accent-orange rounded-full text-xs font-bold uppercase tracking-wide">Edge-AI
+                                Mobile App</span>
+                            <h3 class="text-4xl font-bold text-text-dark">My Transkutaraja</h3>
+                            <p class="text-gray-500 text-lg leading-relaxed">
+                                A real-time bus tracking app using Flutter and onnxruntime. Integrates Edge-AI models
+                                for low-latency ETA predictions, bridging complex research into a high-performance
+                                mobile system.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Flutter</span>
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Onnxruntime</span>
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Google Maps</span>
+                            </div>
+                            <div class="pt-4">
+                                <button
+                                    class="px-8 py-3 bg-text-dark text-white rounded-full font-bold hover:bg-black transition-transform hover:scale-105">View
+                                    Case Study</button>
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <div
+                                class="absolute inset-0 bg-accent-orange/10 rounded-3xl rotate-3 group-hover:rotate-6 transition-transform">
+                            </div>
+                            <img src="https://placehold.co/800x600/FFA500/FFFFFF/png?text=App+Mockup"
+                                alt="Transkutaraja"
+                                class="relative rounded-3xl shadow-lg w-full object-cover border-4 border-white">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Reverse Layout) -->
+                <div
+                    class="glass-card p-8 md:p-12 rounded-[3.5rem] bg-white group hover:shadow-2xl transition-all duration-500">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div class="order-2 lg:order-1 relative">
+                            <div
+                                class="absolute inset-0 bg-blue-100/50 rounded-3xl -rotate-2 group-hover:-rotate-4 transition-transform">
+                            </div>
+                            <img src="https://placehold.co/800x600/8EC5FC/FFFFFF/png?text=Dashboard+UI" alt="SCMS Kalbe"
+                                class="relative rounded-3xl shadow-lg w-full object-cover border-4 border-white">
+                        </div>
+                        <div class="order-1 lg:order-2 space-y-6">
+                            <span
+                                class="px-4 py-2 bg-blue-100 text-blue-600 rounded-full text-xs font-bold uppercase tracking-wide">Supply
+                                Chain System</span>
+                            <h3 class="text-4xl font-bold text-text-dark">SCMS Kalbe (Mobile)</h3>
+                            <p class="text-gray-500 text-lg leading-relaxed">
+                                Enterprise-level SCMS mobile app for PT Kalbe Farma. Engineered the "Master Inventory"
+                                module using Kotlin and CRUD operations, securing 8th place in the Project Management
+                                Challenge.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Kotlin</span>
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Android</span>
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Agile</span>
+                            </div>
+                            <div class="pt-4">
+                                <button
+                                    class="px-8 py-3 bg-transparent border-2 border-text-dark text-text-dark rounded-full font-bold hover:bg-black hover:text-white transition-all">View
+                                    Details</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div
+                    class="glass-card p-8 md:p-12 rounded-[3.5rem] bg-white group hover:shadow-2xl transition-all duration-500">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div class="space-y-6">
+                            <span
+                                class="px-4 py-2 bg-red-100 text-red-600 rounded-full text-xs font-bold uppercase tracking-wide">UI/UX
+                                Design</span>
+                            <h3 class="text-4xl font-bold text-text-dark">SPMB Aceh 2025</h3>
+                            <p class="text-gray-500 text-lg leading-relaxed">
+                                Led the UI/UX design for the official province-wide admission system for
+                                SMA/SMK/SLB. Engineered responsive interfaces and intuitive workflows for
+                                thousands of students, modernizing the regional enrollment process.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Figma</span>
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">UI/UX
+                                    Design</span>
+                                <span class="px-3 py-1 border rounded-lg text-sm text-gray-600">Prototyping</span>
+                            </div>
+                            <div class="pt-4">
+                                <button
+                                    class="px-8 py-3 bg-text-dark text-white rounded-full font-bold hover:bg-black transition-transform hover:scale-105">View
+                                    Case Study</button>
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <div
+                                class="absolute inset-0 bg-red-100/50 rounded-3xl rotate-3 group-hover:rotate-6 transition-transform">
+                            </div>
+                            <img src="assets/spmb-mockup.png" alt="SPMB Aceh 2025"
+                                class="relative rounded-3xl shadow-lg w-full object-cover border-4 border-white">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="glass-card p-10 rounded-[3rem] bg-soft-pink">
+                <h3 class="text-3xl font-bold mb-8">Work History</h3>
+
+                <div class="space-y-8 relative pl-8 border-l-2 border-pink-200 ml-4">
+                    <!-- Job 1 -->
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-0 w-5 h-5 bg-pink-400 rounded-full border-4 border-white">
+                        </div>
+                        <h4 class="text-xl font-bold">LPPM Universitas Syiah Kuala</h4>
+                        <p class="text-sm text-pink-500 font-semibold mb-2">IT Support - Full Time | Aug 2025 - Dec 2025
+                        </p>
+                        <p class="text-gray-600 text-sm">Comprehensive technical support for institutional events and
+                            visual layout for guidebooks.</p>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-0 w-5 h-5 bg-pink-300 rounded-full border-4 border-white">
+                        </div>
+                        <h4 class="text-xl font-bold">PT Kawan Kerja Indonesia</h4>
+                        <p class="text-sm text-pink-500 font-semibold mb-2">Project Manager IT - Intern | Mar 2025 - Jul
+                            2025</p>
+                        <p class="text-gray-600 text-sm">Managed projects (PGTK Bani Harun, Moneytoring), sprint
+                            timelines, and daily meetings.</p>
+                    </div>
+
+                    <!-- Job 3 -->
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-0 w-5 h-5 bg-gray-300 rounded-full border-4 border-white">
+                        </div>
+                        <h4 class="text-xl font-bold">SMKN 2 Banda Aceh</h4>
+                        <p class="text-sm text-gray-500 font-semibold mb-2">Web Developer - Intern | Jul 2024 - Dec 2024
+                        </p>
+                        <p class="text-gray-600 text-sm">Developed School Information System using CodeIgniter 4 and
+                            architected database structures.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-10 rounded-[3rem] bg-white flex flex-col justify-center items-center text-center">
+                <h3 class="text-3xl font-bold mb-4">Let's work together.</h3>
+                <p class="text-gray-500 mb-8 max-w-sm">Open for new opportunities in Software Engineering and scalable
+                    systems.</p>
+                <a href="mailto:yahdinakyeopta74@gmail.com"
+                    class="text-4xl md:text-5xl font-extrabold text-accent-orange hover:text-orange-600 transition-colors">
+                    yahdinakyeopta74@gmail.com
+                </a>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center pb-8 pt-12 text-gray-400 text-sm">
+            <p>&copy; 2026 Yahdi. Crafted with <span class="text-red-300">❤</span> and code.</p>
+        </footer>
+
+    </main>
+</body>
+
+</html>
